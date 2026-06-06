@@ -1,0 +1,15 @@
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\bin\Debug\net7.0\zd1.exe
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\bin\Debug\net7.0\zd1.deps.json
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\bin\Debug\net7.0\zd1.runtimeconfig.json
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\bin\Debug\net7.0\zd1.dll
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\bin\Debug\net7.0\zd1.pdb
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\obj\Debug\net7.0\zd1.csproj.AssemblyReference.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\obj\Debug\net7.0\zd1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\obj\Debug\net7.0\zd1.AssemblyInfoInputs.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\obj\Debug\net7.0\zd1.AssemblyInfo.cs
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\obj\Debug\net7.0\zd1.csproj.CoreCompileInputs.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\obj\Debug\net7.0\zd1.dll
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\obj\Debug\net7.0\refint\zd1.dll
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\obj\Debug\net7.0\zd1.pdb
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\obj\Debug\net7.0\zd1.genruntimeconfig.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin\zd1\obj\Debug\net7.0\ref\zd1.dll
