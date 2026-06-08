@@ -1,0 +1,16 @@
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\zd3.csproj.AssemblyReference.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\zd3.csproj.SuggestedBindingRedirects.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\MainWindow.g.cs
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\App.g.cs
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\zd3_MarkupCompile.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\zd3_MarkupCompile.lref
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\bin\Debug\zd3.exe.config
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\bin\Debug\zd3.exe
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\bin\Debug\zd3.pdb
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\MainWindow.baml
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\zd3.g.resources
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\zd3.Properties.Resources.resources
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\zd3.csproj.GenerateResource.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\zd3.csproj.CoreCompileInputs.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\zd3.exe
+C:\Users\st305a05\OneDrive\Рабочий стол\zd1_panarin-main\zd3\obj\Debug\zd3.pdb
